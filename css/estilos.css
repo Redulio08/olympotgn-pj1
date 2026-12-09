@@ -247,8 +247,9 @@ p {
 }
 
 .precio {
-  font-family: 'Michroma', Arial, sans-serif;
-  font-size: 1.4rem;
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-weight: 600;
+  font-size: 1.5rem;
   color: var(--oro);
 }
 
