@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<!-- =====================================================
+     ARCHIVO: contacto.html
+     PAGINA:  CONTACTO
+     CONTIENE: Formulario con consentimiento RGPD y datos de contacto.
+     Proyecto Pj1 · OLYMPO TGN · Modulo 0373
+     ===================================================== -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | OlympoTGN</title>
+  <meta name="description" content="Pide tu demo gratuita y sin compromiso. Respondo en menos de 24 horas.">
+  <meta name="author" content="Raúl · OlympoTGN">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://redulio08.github.io/olympotgn-pj1/contacto.html">
+  <meta property="og:title" content="Contacto | OlympoTGN">
+  <meta property="og:description" content="Pide tu demo gratuita y sin compromiso. Respondo en menos de 24 horas.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&amp;family=Michroma&amp;family=Montserrat:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="salta" href="#contenido">Saltar al contenido</a>
+
+  <!-- ========== CABECERA Y MENU (igual en todas las paginas) ========== -->
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="" width="32" height="32">
+        OLYMPO <span class="dorado">TGN</span>
+      </a>
+      <nav aria-label="Menú principal">
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+        <ul class="menu" id="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="nosotros.html">Sobre mí</a></li>
+          <li><a href="contacto.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== CONTENIDO PRINCIPAL: CONTACTO ========== -->
+  <main id="contenido">
+    <section class="hero">
+      <div class="contenedor">
+        <p class="etiqueta">Contacto</p>
+        <h1>Pide tu demo gratuita</h1>
+        <p class="intro">Rellena el formulario o escríbeme a <a href="mailto:olympotgn@gmail.com">olympotgn@gmail.com</a>.</p>
+      </div>
+    </section>
+
+    <section class="seccion" aria-label="Formulario de contacto">
+      <div class="contenedor">
+        <form class="formulario" action="https://api.web3forms.com/submit" method="post">
+          <input type="hidden" name="access_key" value="45b7faee-66b0-44d2-806a-c839b306f96e">
+          <input type="hidden" name="subject" value="Nueva solicitud desde OlympoTGN">
+
+          <div class="campo">
+            <label for="nombre">Nombre *</label>
+            <input type="text" id="nombre" name="nombre" autocomplete="name" required>
+          </div>
+          <div class="campo">
+            <label for="email">Email *</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="campo">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" autocomplete="tel">
+          </div>
+          <div class="campo">
+            <label for="servicio">Servicio *</label>
+            <select id="servicio" name="servicio" required>
+              <option value="">Elige una opción</option>
+              <option>Web informativa</option>
+              <option>Web comercial</option>
+              <option>Web a medida</option>
+              <option>Rediseño</option>
+              <option>No lo sé todavía</option>
+            </select>
+          </div>
+          <div class="campo">
+            <label for="mensaje">Mensaje *</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+          </div>
+
+          <div class="casilla">
+            <input type="checkbox" id="privacidad" name="privacidad" value="acepto" required>
+            <label for="privacidad">He leído y acepto la <a href="privacidad.html">política de privacidad</a>. *</label>
+          </div>
+
+          <p class="info-legal">Responsable: OlympoTGN. Finalidad: responder a tu solicitud. Puedes ejercer tus derechos de acceso, rectificación y supresión escribiendo al email de contacto.</p>
+
+          <button class="btn" type="submit">Enviar</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <!-- ========== FIN DEL CONTENIDO PRINCIPAL ========== -->
+
+  <!-- ========== PIE DE PAGINA (igual en todas las paginas) ========== -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-rejilla">
+        <div>
+          <p class="logo">OLYMPO <span class="dorado">TGN</span></p>
+          <p>Diseño web sencillo y a medida desde Tarragona.</p>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <address>
+            <a href="mailto:olympotgn@gmail.com">olympotgn@gmail.com</a><br>
+            Tarragona, España
+          </address>
+        </div>
+        <nav aria-label="Información legal">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+            <li><a href="cookies.html">Política de cookies</a></li>
+            <li><a href="#" id="configurar-cookies">Configurar cookies</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="copy"><small>© 2025 OlympoTGN · Tarragona</small></p>
+    </div>
+  </footer>
+
+  <!-- ========== AVISO DE COOKIES (lo controla js/main.js) ========== -->
+  <div class="cookies" id="aviso-cookies" role="dialog" aria-labelledby="titulo-cookies" hidden>
+    <p id="titulo-cookies"><strong>Cookies</strong></p>
+    <p>Esta web solo usa cookies técnicas necesarias. Más información en la <a href="cookies.html">política de cookies</a>.</p>
+    <div class="botones">
+      <button class="btn linea" type="button" id="cookies-rechazar">Solo necesarias</button>
+      <button class="btn" type="button" id="cookies-aceptar">Aceptar</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<!-- =====================================================
+     ARCHIVO: index.html
+     PAGINA:  INICIO
+     CONTIENE: Portada, resumen de servicios, como trabajo y llamada a la accion.
+     Proyecto Pj1 · OLYMPO TGN · Modulo 0373
+     ===================================================== -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OlympoTGN | Diseño web en Tarragona</title>
+  <meta name="description" content="Diseño web sencillo y a medida en Tarragona: webs informativas, comerciales y rediseños. Pide tu demo gratuita.">
+  <meta name="author" content="Raúl · OlympoTGN">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://redulio08.github.io/olympotgn-pj1/">
+  <meta property="og:title" content="OlympoTGN | Diseño web en Tarragona">
+  <meta property="og:description" content="Diseño web sencillo y a medida en Tarragona: webs informativas, comerciales y rediseños. Pide tu demo gratuita.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&amp;family=Michroma&amp;family=Montserrat:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "OlympoTGN",
+    "description": "Diseño y desarrollo web en Tarragona.",
+    "url": "https://redulio08.github.io/olympotgn-pj1/",
+    "logo": "https://redulio08.github.io/olympotgn-pj1/img/logo.svg",
+    "email": "olympotgn@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Tarragona",
+      "addressCountry": "ES"
+    },
+    "founder": { "@type": "Person", "name": "Raúl" },
+    "priceRange": "350 € - 1.200 €"
+  }
+  </script>
+</head>
+<body>
+  <a class="salta" href="#contenido">Saltar al contenido</a>
+
+  <!-- ========== CABECERA Y MENU (igual en todas las paginas) ========== -->
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="" width="32" height="32">
+        OLYMPO <span class="dorado">TGN</span>
+      </a>
+      <nav aria-label="Menú principal">
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+        <ul class="menu" id="menu">
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="nosotros.html">Sobre mí</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== CONTENIDO PRINCIPAL: INICIO ========== -->
+  <main id="contenido">
+    <section class="hero">
+      <div class="contenedor">
+        <p class="etiqueta">Diseño web · Tarragona</p>
+        <h1>Diseño web <span class="dorado">sin humo</span></h1>
+        <p>Soy Raúl y hago páginas web claras, rápidas y adaptadas al móvil para pequeños negocios.</p>
+        <div class="botones">
+          <a class="btn" href="contacto.html">Pedir demo gratuita</a>
+          <a class="btn linea" href="servicios.html">Ver servicios</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="t-servicios">
+      <div class="contenedor">
+        <h2 id="t-servicios" class="centrado">Servicios</h2>
+        <p class="intro centrado">Cuatro opciones según lo que necesite tu negocio.</p>
+        <div class="rejilla">
+          <article class="tarjeta">
+            <h3>Web informativa</h3>
+            <p class="precio">350 €</p>
+            <p>Una página con lo esencial de tu negocio.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Web comercial</h3>
+            <p class="precio">550 €</p>
+            <p>Hasta 4 páginas y formulario de contacto.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Web a medida</h3>
+            <p class="precio">desde 1.200 €</p>
+            <p>Diseño y funciones únicas para tu proyecto.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Rediseño</h3>
+            <p class="precio">a valorar</p>
+            <p>Renovamos tu web antigua.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion oscura" aria-labelledby="t-pasos">
+      <div class="contenedor">
+        <h2 id="t-pasos" class="centrado">Cómo trabajo</h2>
+        <p class="intro centrado">Tres pasos, sin sorpresas.</p>
+        <ol class="pasos">
+          <li><h3>1. Demo gratuita</h3><p>En 1–5 días tienes una primera versión para verla en el navegador.</p></li>
+          <li><h3>2. Desarrollo</h3><p>Con tus textos e imágenes, la web queda lista en 1–2 semanas.</p></li>
+          <li><h3>3. Publicación</h3><p>La subo a internet y tienes un periodo de pequeños ajustes gratis.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="seccion centrado" aria-labelledby="t-cta">
+      <div class="contenedor">
+        <h2 id="t-cta">¿Tienes un proyecto en mente?</h2>
+        <p class="intro">Cuéntamelo y te preparo una demo sin compromiso.</p>
+        <a class="btn" href="contacto.html">Contactar</a>
+      </div>
+    </section>
+  </main>
+  <!-- ========== FIN DEL CONTENIDO PRINCIPAL ========== -->
+
+  <!-- ========== PIE DE PAGINA (igual en todas las paginas) ========== -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-rejilla">
+        <div>
+          <p class="logo">OLYMPO <span class="dorado">TGN</span></p>
+          <p>Diseño web sencillo y a medida desde Tarragona.</p>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <address>
+            <a href="mailto:olympotgn@gmail.com">olympotgn@gmail.com</a><br>
+            Tarragona, España
+          </address>
+        </div>
+        <nav aria-label="Información legal">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+            <li><a href="cookies.html">Política de cookies</a></li>
+            <li><a href="#" id="configurar-cookies">Configurar cookies</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="copy"><small>© 2025 OlympoTGN · Tarragona</small></p>
+    </div>
+  </footer>
+
+  <!-- ========== AVISO DE COOKIES (lo controla js/main.js) ========== -->
+  <div class="cookies" id="aviso-cookies" role="dialog" aria-labelledby="titulo-cookies" hidden>
+    <p id="titulo-cookies"><strong>Cookies</strong></p>
+    <p>Esta web solo usa cookies técnicas necesarias. Más información en la <a href="cookies.html">política de cookies</a>.</p>
+    <div class="botones">
+      <button class="btn linea" type="button" id="cookies-rechazar">Solo necesarias</button>
+      <button class="btn" type="button" id="cookies-aceptar">Aceptar</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

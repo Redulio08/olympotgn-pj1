@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://redulio08.github.io/olympotgn-pj1/sitemap.xml

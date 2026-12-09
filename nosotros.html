@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!-- =====================================================
+     ARCHIVO: nosotros.html
+     PAGINA:  SOBRE MI
+     CONTIENE: Quien hay detras de OlympoTGN y preguntas frecuentes.
+     Proyecto Pj1 · OLYMPO TGN · Modulo 0373
+     ===================================================== -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sobre mí | OlympoTGN</title>
+  <meta name="description" content="Quién hay detrás de OlympoTGN y respuestas a las preguntas más frecuentes.">
+  <meta name="author" content="Raúl · OlympoTGN">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://redulio08.github.io/olympotgn-pj1/nosotros.html">
+  <meta property="og:title" content="Sobre mí | OlympoTGN">
+  <meta property="og:description" content="Quién hay detrás de OlympoTGN y respuestas a las preguntas más frecuentes.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&amp;family=Michroma&amp;family=Montserrat:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="salta" href="#contenido">Saltar al contenido</a>
+
+  <!-- ========== CABECERA Y MENU (igual en todas las paginas) ========== -->
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="index.html">
+        <img src="img/logo.svg" alt="" width="32" height="32">
+        OLYMPO <span class="dorado">TGN</span>
+      </a>
+      <nav aria-label="Menú principal">
+        <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+        <ul class="menu" id="menu">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="nosotros.html" aria-current="page">Sobre mí</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ========== CONTENIDO PRINCIPAL: SOBRE MI ========== -->
+  <main id="contenido">
+    <section class="hero">
+      <div class="contenedor">
+        <p class="etiqueta">Quién soy</p>
+        <h1>Sobre mí</h1>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="t-historia">
+      <div class="contenedor legal">
+        <img class="ilustracion" src="img/escritorio.svg" alt="Ilustración de un portátil con una página web en construcción" width="360" height="240">
+        <h2 id="t-historia">Hola, soy Raúl</h2>
+        <p>OlympoTGN nació como proyecto de clase en el grado medio de informática en Tarragona y decidí tomármelo en serio.</p>
+        <p>Me encargo de todo el proceso: diseño, programación y publicación. Escribo cada web desde cero, sin plantillas, para que sea rápida y fácil de usar.</p>
+        <p>Mi objetivo es que cualquier negocio pequeño pueda tener una web profesional sin complicaciones y entendiendo en todo momento qué está pagando.</p>
+      </div>
+    </section>
+
+    <section class="seccion oscura" aria-labelledby="t-faq">
+      <div class="contenedor">
+        <h2 id="t-faq" class="centrado">Preguntas frecuentes</h2>
+        <div class="faq">
+          <details>
+            <summary>¿Cuánto tarda en estar lista mi web?</summary>
+            <p>La demo en 1–5 días y la web final en 1–2 semanas.</p>
+          </details>
+          <details>
+            <summary>¿Qué tengo que preparar?</summary>
+            <p>Para la demo, nada. Después, los textos, el logo y las fotos que tengas.</p>
+          </details>
+          <details>
+            <summary>¿Puedo pedir cambios?</summary>
+            <p>Sí. Los ajustes pequeños tras la entrega son gratis durante un tiempo.</p>
+          </details>
+          <details>
+            <summary>¿Cuándo pago?</summary>
+            <p>Solo si decides seguir después de ver la demo.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- ========== FIN DEL CONTENIDO PRINCIPAL ========== -->
+
+  <!-- ========== PIE DE PAGINA (igual en todas las paginas) ========== -->
+  <footer class="pie">
+    <div class="contenedor">
+      <div class="pie-rejilla">
+        <div>
+          <p class="logo">OLYMPO <span class="dorado">TGN</span></p>
+          <p>Diseño web sencillo y a medida desde Tarragona.</p>
+        </div>
+        <div>
+          <h2>Contacto</h2>
+          <address>
+            <a href="mailto:olympotgn@gmail.com">olympotgn@gmail.com</a><br>
+            Tarragona, España
+          </address>
+        </div>
+        <nav aria-label="Información legal">
+          <h2>Legal</h2>
+          <ul>
+            <li><a href="privacidad.html">Política de privacidad</a></li>
+            <li><a href="cookies.html">Política de cookies</a></li>
+            <li><a href="#" id="configurar-cookies">Configurar cookies</a></li>
+          </ul>
+        </nav>
+      </div>
+      <p class="copy"><small>© 2025 OlympoTGN · Tarragona</small></p>
+    </div>
+  </footer>
+
+  <!-- ========== AVISO DE COOKIES (lo controla js/main.js) ========== -->
+  <div class="cookies" id="aviso-cookies" role="dialog" aria-labelledby="titulo-cookies" hidden>
+    <p id="titulo-cookies"><strong>Cookies</strong></p>
+    <p>Esta web solo usa cookies técnicas necesarias. Más información en la <a href="cookies.html">política de cookies</a>.</p>
+    <div class="botones">
+      <button class="btn linea" type="button" id="cookies-rechazar">Solo necesarias</button>
+      <button class="btn" type="button" id="cookies-aceptar">Aceptar</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
