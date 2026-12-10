@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<!-- Prototipo de baja fidelidad (wireframes) de la web OlympoTGN - Pj1 -->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prototipo OlympoTGN (wireframes)</title>
+  <meta name="robots" content="noindex">
+  <style>
+    body { margin: 0; padding: 30px; background: #e9e9e9; font-family: Arial, sans-serif; color: #333; }
+    h1 { font-size: 24px; margin: 0 0 5px; }
+    .nota { margin: 0 0 30px; color: #666; font-size: 14px; }
+    h2 { font-size: 18px; margin: 40px 0 10px; border-bottom: 2px solid #999; padding-bottom: 5px; }
+    .fila { display: flex; gap: 30px; align-items: flex-start; flex-wrap: wrap; }
+    .marco { background: #fff; border: 2px solid #555; padding: 10px; }
+    .marco p.tit { margin: 0 0 8px; font-size: 12px; font-weight: bold; color: #555; }
+    .escritorio { width: 720px; }
+    .movil { width: 200px; }
+    .caja { background: #d6d6d6; border: 1px dashed #888; margin-bottom: 8px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; color: #444; padding: 6px; box-sizing: border-box; }
+    .oscura { background: #9a9a9a; color: #fff; }
+    .boton { background: #bdbdbd; border: 1px solid #555; }
+    .cols { display: flex; gap: 8px; }
+    .cols .caja { flex: 1; }
+  </style>
+</head>
+<body>
+  <h1>Prototipo OlympoTGN – wireframes</h1>
+  <p class="nota">Baja fidelidad. Escritorio (1440 px, a escala) y móvil (390 px, a escala). Colores finales: negro, dorado y violeta.</p>
+
+  <h2>Inicio (index.html)</h2>
+  <div class="fila">
+    <div class="marco escritorio">
+      <p class="tit">Escritorio</p>
+      <div class="cols"><div class="caja oscura" style="flex:0 0 120px;height:40px">LOGO</div><div class="caja oscura" style="height:40px">Menú: Inicio · Servicios · Sobre mí · Contacto</div></div>
+      <div class="caja" style="height:170px;flex-direction:column">ETIQUETA<br><b style="font-size:20px">H1 · Título principal</b>Frase de presentación<br><br><span class="caja boton" style="width:160px">Botón demo</span></div>
+      <div class="caja" style="height:30px">H2 · Servicios</div>
+      <div class="cols"><div class="caja" style="height:90px">Tarjeta<br>servicio 1<br>+ precio</div><div class="caja" style="height:90px">Tarjeta<br>servicio 2<br>+ precio</div><div class="caja" style="height:90px">Tarjeta<br>servicio 3<br>+ precio</div><div class="caja" style="height:90px">Tarjeta<br>servicio 4<br>+ precio</div></div>
+      <div class="caja" style="height:30px">H2 · Cómo trabajo</div>
+      <div class="cols"><div class="caja" style="height:60px">Paso 1</div><div class="caja" style="height:60px">Paso 2</div><div class="caja" style="height:60px">Paso 3</div></div>
+      <div class="caja" style="height:60px">Bloque de contacto + botón</div>
+      <div class="cols"><div class="caja oscura" style="height:60px">Marca</div><div class="caja oscura" style="height:60px">Contacto</div><div class="caja oscura" style="height:60px">Legal</div></div>
+    </div>
+    <div class="marco movil">
+      <p class="tit">Móvil</p>
+      <div class="cols"><div class="caja oscura" style="height:34px">LOGO</div><div class="caja oscura" style="flex:0 0 50px;height:34px">Menú</div></div>
+      <div class="caja" style="height:120px">H1 + frase<br>+ botón</div>
+      <div class="caja" style="height:55px">Servicio 1</div>
+      <div class="caja" style="height:55px">Servicio 2</div>
+      <div class="caja" style="height:55px">Servicio 3</div>
+      <div class="caja" style="height:55px">Servicio 4</div>
+      <div class="caja" style="height:45px">Pasos 1-3<br>(en columna)</div>
+      <div class="caja" style="height:40px">Contacto</div>
+      <div class="caja oscura" style="height:60px">Pie apilado</div>
+    </div>
+  </div>
+
+  <h2>Servicios (servicios.html)</h2>
+  <div class="fila">
+    <div class="marco escritorio">
+      <p class="tit">Escritorio</p>
+      <div class="cols"><div class="caja oscura" style="flex:0 0 120px;height:40px">LOGO</div><div class="caja oscura" style="height:40px">Menú</div></div>
+      <div class="caja" style="height:90px"><b>H1 · Servicios</b>&nbsp;+ frase</div>
+      <div class="cols"><div class="caja" style="height:130px">H2 Servicio 1<br>precio<br>lista</div><div class="caja" style="height:130px">H2 Servicio 2<br>precio<br>lista</div><div class="caja" style="height:130px">H2 Servicio 3<br>precio<br>lista</div><div class="caja" style="height:130px">H2 Servicio 4<br>precio<br>lista</div></div>
+      <div class="caja" style="height:30px">H2 · Comparativa</div>
+      <div class="caja" style="height:110px">TABLA: servicio · páginas · formulario · plazo · precio</div>
+      <div class="cols"><div class="caja oscura" style="height:60px">Marca</div><div class="caja oscura" style="height:60px">Contacto</div><div class="caja oscura" style="height:60px">Legal</div></div>
+    </div>
+    <div class="marco movil">
+      <p class="tit">Móvil</p>
+      <div class="cols"><div class="caja oscura" style="height:34px">LOGO</div><div class="caja oscura" style="flex:0 0 50px;height:34px">Menú</div></div>
+      <div class="caja" style="height:70px">H1 Servicios</div>
+      <div class="caja" style="height:70px">Servicio 1</div>
+      <div class="caja" style="height:70px">Servicio 2</div>
+      <div class="caja" style="height:70px">Servicio 3</div>
+      <div class="caja" style="height:70px">Servicio 4</div>
+      <div class="caja" style="height:70px">Tabla<br>(scroll lateral)</div>
+      <div class="caja oscura" style="height:60px">Pie apilado</div>
+    </div>
+  </div>
+
+  <h2>Contacto (contacto.html)</h2>
+  <div class="fila">
+    <div class="marco escritorio">
+      <p class="tit">Escritorio</p>
+      <div class="cols"><div class="caja oscura" style="flex:0 0 120px;height:40px">LOGO</div><div class="caja oscura" style="height:40px">Menú</div></div>
+      <div class="caja" style="height:90px"><b>H1 · Pide tu demo</b>&nbsp;+ email</div>
+      <div style="width:60%;margin:0 auto">
+        <div class="caja" style="height:30px">Nombre *</div>
+        <div class="caja" style="height:30px">Email *</div>
+        <div class="caja" style="height:30px">Teléfono</div>
+        <div class="caja" style="height:30px">Servicio (desplegable) *</div>
+        <div class="caja" style="height:70px">Mensaje *</div>
+        <div class="caja" style="height:30px">☐ Acepto la política de privacidad *</div>
+        <div class="caja" style="height:30px">Información básica de protección de datos</div>
+        <div class="caja boton" style="height:30px;width:120px">Enviar</div>
+      </div>
+      <div class="cols"><div class="caja oscura" style="height:60px">Marca</div><div class="caja oscura" style="height:60px">Contacto</div><div class="caja oscura" style="height:60px">Legal</div></div>
+    </div>
+    <div class="marco movil">
+      <p class="tit">Móvil</p>
+      <div class="cols"><div class="caja oscura" style="height:34px">LOGO</div><div class="caja oscura" style="flex:0 0 50px;height:34px">Menú</div></div>
+      <div class="caja" style="height:60px">H1 + email</div>
+      <div class="caja" style="height:26px">Nombre</div>
+      <div class="caja" style="height:26px">Email</div>
+      <div class="caja" style="height:26px">Teléfono</div>
+      <div class="caja" style="height:26px">Servicio</div>
+      <div class="caja" style="height:60px">Mensaje</div>
+      <div class="caja" style="height:26px">☐ Privacidad</div>
+      <div class="caja boton" style="height:26px">Enviar</div>
+      <div class="caja oscura" style="height:60px">Pie apilado</div>
+    </div>
+  </div>
+</body>
+</html>
