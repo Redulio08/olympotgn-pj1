@@ -246,6 +246,10 @@ p {
   background: var(--negro);
 }
 
+.tarifa {
+  color: var(--suave);
+}
+
 .precio {
   font-family: 'Montserrat', Arial, sans-serif;
   font-weight: 600;
@@ -459,6 +463,12 @@ textarea:focus {
 
 .cookies p {
   font-size: 0.85rem;
+}
+
+.cookies h2 {
+  font-family: 'Montserrat', Arial, sans-serif;
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
 }
 
 .cookies .botones {
